@@ -1,6 +1,6 @@
 # OTS – ispitni projekat, startni paket
 
-- **Web aplikacija:** https://nevenaamilenkovic.github.io/OTS-Ispitni-projekat/web/index.html
+- **Web aplikacija:** https://nevenaamilenkovic.github.io/Osnovi_testiranja_softvera_JANUAR/web/index.html
 - **Mobilna aplikacija:** [RAF-Planer.apk](mobile/RAF-Planer.apk)
 - **Ceo paket:** dugme **Code → Download ZIP**
 
@@ -23,7 +23,7 @@ Aplikacija je ista na obe adrese. U `config.py` upišite onu koju koristite:
 
 | Način | Adresa |
 |---|---|
-| Online | `https://nevenaamilenkovic.github.io/OTS-Ispitni-projekat/web` |
+| Online | `https://nevenaamilenkovic.github.io/Osnovi_testiranja_softvera_JANUAR/web` |
 | Lokalno | `http://localhost:8000` |
 
 Online verzija uvek koristi javni API. Rezervni API radi samo lokalno.
