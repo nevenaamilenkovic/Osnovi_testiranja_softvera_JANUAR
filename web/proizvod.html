@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proizvod | RAF Shop</title>
+  <link rel="stylesheet" href="stil.css">
+  <link rel="icon" href="data:,">
+</head>
+<body data-strana="proizvod">
+  <header class="zaglavlje">
+    <a class="logo" href="katalog.html">RAF Shop</a>
+    <nav>
+      <a id="nav-katalog" href="katalog.html">Katalog</a>
+      <a id="nav-korpa" href="korpa.html">Korpa <span id="broj-artikala" class="bedz">0</span></a>
+      <span id="pozdrav"></span>
+      <button id="odjava" class="sporedno" type="button">Odjava</button>
+    </nav>
+  </header>
+  <main>
+    <p id="ucitavanje">Učitavanje...</p>
+    <p id="poruka" class="uspeh" role="status"></p>
+    <p id="greska" class="greska" role="alert"></p>
+    <article id="detalji" class="panel detalji" hidden>
+      <img id="slika" alt="">
+      <div>
+        <h1 id="naziv"></h1>
+        <p id="opis"></p>
+        <p id="cena" class="cena"></p>
+        <p id="stanje"></p>
+        <label for="kolicina">Količina</label>
+        <input id="kolicina" type="number" value="1">
+        <button id="dodaj" type="button">Dodaj u korpu</button>
+      </div>
+    </article>
+  </main>
+  <script src="podesavanja.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

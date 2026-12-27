@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog | RAF Shop</title>
+  <link rel="stylesheet" href="stil.css">
+  <link rel="icon" href="data:,">
+</head>
+<body data-strana="katalog">
+  <header class="zaglavlje">
+    <a class="logo" href="katalog.html">RAF Shop</a>
+    <nav>
+      <a id="nav-katalog" href="katalog.html">Katalog</a>
+      <a id="nav-korpa" href="korpa.html">Korpa <span id="broj-artikala" class="bedz">0</span></a>
+      <span id="pozdrav"></span>
+      <button id="odjava" class="sporedno" type="button">Odjava</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Katalog</h1>
+    <div class="alati">
+      <form id="forma-pretraga">
+        <label for="pretraga">Pretraga</label>
+        <input id="pretraga" name="q" type="search">
+        <button id="dugme-pretraga" type="submit">Traži</button>
+      </form>
+      <div>
+        <label for="kategorija">Kategorija</label>
+        <select id="kategorija">
+          <option value="">Sve kategorije</option>
+        </select>
+      </div>
+      <div>
+        <label for="sortiranje">Sortiranje</label>
+        <select id="sortiranje">
+          <option value="">Podrazumevano</option>
+          <option value="cena-rastuce">Cena: rastuće</option>
+          <option value="cena-opadajuce">Cena: opadajuće</option>
+          <option value="naziv-az">Naziv: A–Z</option>
+          <option value="naziv-za">Naziv: Z–A</option>
+        </select>
+      </div>
+    </div>
+    <p id="poruka" class="uspeh" role="status"></p>
+    <p id="greska" class="greska" role="alert"></p>
+    <p id="ucitavanje">Učitavanje...</p>
+    <p>Pronađeno proizvoda: <strong id="ukupno-proizvoda">0</strong></p>
+    <div id="proizvodi" class="mreza"></div>
+    <div class="stranice">
+      <button id="prethodna" class="sporedno" type="button">Prethodna</button>
+      <span id="strana-info"></span>
+      <button id="sledeca" class="sporedno" type="button">Sledeća</button>
+    </div>
+  </main>
+  <script src="podesavanja.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

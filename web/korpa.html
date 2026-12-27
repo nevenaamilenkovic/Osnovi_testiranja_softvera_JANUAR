@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Korpa | RAF Shop</title>
+  <link rel="stylesheet" href="stil.css">
+  <link rel="icon" href="data:,">
+</head>
+<body data-strana="korpa">
+  <header class="zaglavlje">
+    <a class="logo" href="katalog.html">RAF Shop</a>
+    <nav>
+      <a id="nav-katalog" href="katalog.html">Katalog</a>
+      <a id="nav-korpa" href="korpa.html">Korpa <span id="broj-artikala" class="bedz">0</span></a>
+      <span id="pozdrav"></span>
+      <button id="odjava" class="sporedno" type="button">Odjava</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Korpa</h1>
+    <p id="prazna-korpa" hidden>Korpa je prazna.</p>
+    <p id="greska" class="greska" role="alert"></p>
+    <table id="tabela-korpe">
+      <thead>
+        <tr><th>Proizvod</th><th>Cena</th><th>Količina</th><th>Ukupno</th><th></th></tr>
+      </thead>
+      <tbody id="stavke"></tbody>
+    </table>
+    <section class="panel uzak">
+      <form id="forma-kupon">
+        <label for="kupon">Kupon</label>
+        <input id="kupon" autocomplete="off">
+        <button id="primeni-kupon" class="sporedno" type="submit">Primeni</button>
+        <p id="poruka-kupon" role="status"></p>
+      </form>
+      <dl>
+        <dt>Međuzbir</dt><dd id="medjuzbir"></dd>
+        <dt>Popust</dt><dd id="popust"></dd>
+        <dt>Dostava</dt><dd id="dostava"></dd>
+        <dt>Ukupno</dt><dd id="ukupno"></dd>
+      </dl>
+      <button id="nastavi" type="button">Nastavi na plaćanje</button>
+    </section>
+  </main>
+  <script src="podesavanja.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

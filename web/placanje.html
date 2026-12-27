@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plaćanje | RAF Shop</title>
+  <link rel="stylesheet" href="stil.css">
+  <link rel="icon" href="data:,">
+</head>
+<body data-strana="placanje">
+  <header class="zaglavlje">
+    <a class="logo" href="katalog.html">RAF Shop</a>
+    <nav>
+      <a id="nav-katalog" href="katalog.html">Katalog</a>
+      <a id="nav-korpa" href="korpa.html">Korpa <span id="broj-artikala" class="bedz">0</span></a>
+      <span id="pozdrav"></span>
+      <button id="odjava" class="sporedno" type="button">Odjava</button>
+    </nav>
+  </header>
+  <main>
+    <form id="forma-placanje" class="panel uzak" novalidate>
+      <h1>Plaćanje</h1>
+      <label for="ime-prezime">Ime i prezime</label>
+      <input id="ime-prezime">
+      <p id="greska-ime" class="greska"></p>
+      <label for="email">Email</label>
+      <input id="email">
+      <p id="greska-email" class="greska"></p>
+      <label for="telefon">Telefon</label>
+      <input id="telefon">
+      <p id="greska-telefon" class="greska"></p>
+      <label for="grad">Grad</label>
+      <select id="grad">
+        <option value="">Izaberite grad</option>
+        <option>Beograd</option>
+        <option>Novi Sad</option>
+        <option>Niš</option>
+        <option>Kragujevac</option>
+      </select>
+      <p id="greska-grad" class="greska"></p>
+      <fieldset>
+        <legend>Način plaćanja</legend>
+        <label><input type="radio" name="nacin" id="nacin-kartica" value="Kartica" checked> Kartica</label>
+        <label><input type="radio" name="nacin" id="nacin-pouzece" value="Pouzeće"> Pouzeće</label>
+      </fieldset>
+      <label><input type="checkbox" id="uslovi"> Prihvatam uslove kupovine</label>
+      <p id="greska-uslovi" class="greska"></p>
+      <p>Za plaćanje: <strong id="za-placanje"></strong></p>
+      <p id="greska" class="greska" role="alert"></p>
+      <button id="poruci" type="submit">Poruči</button>
+    </form>
+  </main>
+  <script src="podesavanja.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
